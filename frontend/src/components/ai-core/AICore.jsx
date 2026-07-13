@@ -1,0 +1,1 @@
+export default function AICore(){return <div className='core'><div className='orb'></div><h2>JarvisX AI Core</h2><p>Idle</p></div>}

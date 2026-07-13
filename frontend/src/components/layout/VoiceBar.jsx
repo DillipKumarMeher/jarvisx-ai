@@ -1,0 +1,1 @@
+export default function VoiceBar(){return <div className='voice'>🎤 Type or Speak...</div>}

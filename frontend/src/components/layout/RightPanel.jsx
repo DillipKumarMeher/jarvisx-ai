@@ -1,0 +1,1 @@
+export default function RightPanel(){return <aside className='right'>Chat Panel</aside>}

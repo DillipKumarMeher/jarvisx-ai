@@ -1,0 +1,2 @@
+import Header from './Header';import Sidebar from './Sidebar';import RightPanel from './RightPanel';import VoiceBar from './VoiceBar';import AICore from '../ai-core/AICore';import '../../styles/dashboard.css';
+export default function Layout(){return(<div className='app'><Header/><div className='main'><Sidebar/><main className='center'><AICore/></main><RightPanel/></div><VoiceBar/></div>)}
